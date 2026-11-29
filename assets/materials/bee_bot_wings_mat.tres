@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/bee_wings_shader.gdshader" id="1_b2ohr"]
+[ext_resource type="Texture2D" path="res://assets/pets/bee_bot_wing_pattern.png" id="2_wfea8"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_b2ohr")
+shader_parameter/wing_pattern_sampler = ExtResource("2_wfea8")
+shader_parameter/emission_color = Color(1, 0.584314, 0, 1)
+shader_parameter/global_intensity = 1.0

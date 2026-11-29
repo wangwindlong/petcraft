@@ -1,0 +1,5 @@
+.godot/
+*.tmp
+
+# Local file unrelated to the game.
+/data/redmi-tv-toolkit.apk

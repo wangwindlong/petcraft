@@ -1,0 +1,28 @@
+[gd_resource type="Resource" load_steps=7 format=3]
+[ext_resource type="Script" path="res://data/species.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/pets/bee_bot.glb" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portraits/bee_bot.png" id="3"]
+[ext_resource type="Material" path="res://assets/materials/bee_bot_lights_mat.tres" id="m1"]
+[ext_resource type="Material" path="res://assets/materials/bee_bot_eyes_mat.tres" id="m2"]
+[ext_resource type="Material" path="res://assets/materials/bee_bot_wings_mat.tres" id="m3"]
+[resource]
+script = ExtResource("1")
+id = "bee"
+title = "琥珀巡蜂"
+latin = "Apis aurea"
+element = "metal"
+habitat = "金棘花原"
+note = "微光藏在琥珀色的腹甲里。它以触角感知电场，总会先于雷雨返回巢穴。"
+hp = 78
+attack = 14
+speed = 18
+model = ExtResource("2")
+portrait = ExtResource("3")
+model_scale = 1.35
+lift = 0.32
+animation_map = {"walk": "", "idle": "Idle", "attack": "spit_attack"}
+skills = PackedStringArray("strike", "storm")
+surface_materials = {1: ExtResource("m1"), 2: ExtResource("m2"), 3: ExtResource("m3")}
+index = 1
+field_location = Vector2(2.3, 12.4)
+motion_bone = "torso"

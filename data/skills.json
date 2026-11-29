@@ -1,0 +1,8 @@
+{
+  "strike": {"title":"原素突击","power":8,"cost":0,"bonus":"","extra":0},
+  "storm": {"title":"电弧穿刺","power":10,"cost":2,"bonus":"雷","extra":12},
+  "shade": {"title":"薄暮回声","power":12,"cost":2,"bonus":"暗","extra":10},
+  "frost": {"title":"凝霜波动","power":11,"cost":2,"bonus":"冰","extra":11},
+  "ember": {"title":"烬心脉冲","power":13,"cost":2,"bonus":"雷","extra":9},
+  "venom": {"title":"蚀岩角击","power":12,"cost":2,"bonus":"毒","extra":10}
+}

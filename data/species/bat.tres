@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=4 format=3]
+[ext_resource type="Script" path="res://data/species.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/pets/night_bat.tscn" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portraits/bat.png" id="3"]
+[resource]
+script = ExtResource("1")
+id = "bat"
+title = "暮绒夜蝠"
+latin = "Vesper umbra"
+element = "wood"
+habitat = "薄暮林冠"
+note = "林间的夜行访客。翼尖拂过树梢时几乎无声，只有圆圆的耳廓微微转动。"
+hp = 76
+attack = 15
+speed = 19
+model = ExtResource("2")
+portrait = ExtResource("3")
+model_scale = 1.45
+lift = 0.42
+animation_map = {"walk": "", "idle": "Idle", "attack": ""}
+skills = PackedStringArray("strike", "shade")
+index = 2
+field_location = Vector2(-23, -9)
+motion_bone = "body"

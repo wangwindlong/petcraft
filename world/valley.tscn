@@ -1,0 +1,39 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://world/valley.gd" id="1_valley"]
+[ext_resource type="Shader" path="res://world/highland_sky.gdshader" id="2_sky"]
+[ext_resource type="Texture2D" path="res://assets/canyon/brush_noise.png" id="3_noise"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sky"]
+shader = ExtResource("2_sky")
+shader_parameter/brush = ExtResource("3_noise")
+
+[sub_resource type="Sky" id="Sky_valley"]
+sky_material = SubResource("ShaderMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_valley"]
+background_mode = 2
+sky = SubResource("Sky_valley")
+ambient_light_source = 2
+ambient_light_color = Color(0.756863, 0.843137, 0.941176, 1)
+ambient_light_sky_contribution = 0.0
+ambient_light_energy = 0.65
+reflected_light_source = 1
+tonemap_exposure = 0.94
+fog_enabled = true
+fog_light_color = Color(0.741176, 0.831373, 0.909804, 1)
+fog_density = 0.0043
+fog_sky_affect = 0.21
+
+[node name="WindrestValley" type="Node3D"]
+script = ExtResource("1_valley")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_valley")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.680678, -0.820305, 0)
+light_color = Color(1, 0.941176, 0.85098, 1)
+light_energy = 0.8
+shadow_enabled = true
+directional_shadow_max_distance = 45.0

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" load_steps=6 format=3]
+[ext_resource type="Script" path="res://data/species.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/pets/beetle_bot.glb" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portraits/beetle_bot.png" id="3"]
+[ext_resource type="Material" path="res://assets/materials/beetle_bot_eyes_mat.tres" id="m1"]
+[ext_resource type="Material" path="res://assets/materials/beetle_bot_lights_mat.tres" id="m2"]
+[resource]
+script = ExtResource("1")
+id = "beetle"
+title = "岩壳锹甲"
+latin = "Lucanus terra"
+element = "earth"
+habitat = "砾岩台地"
+note = "沉重的甲壳与岩层颜色相近。它善于伏击，将毒液沿着角尖注入目标。"
+hp = 102
+attack = 15
+speed = 8
+model = ExtResource("2")
+portrait = ExtResource("3")
+model_scale = 0.98
+lift = 0.02
+animation_map = {"walk": "walk", "idle": "idle", "attack": "headbutt"}
+skills = PackedStringArray("strike", "venom")
+surface_materials = {1: ExtResource("m1"), 2: ExtResource("m2")}
+index = 5
+field_location = Vector2(-13, -24)
+motion_bone = "body"

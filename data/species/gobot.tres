@@ -1,0 +1,28 @@
+[gd_resource type="Resource" load_steps=6 format=3]
+[ext_resource type="Script" path="res://data/species.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/pets/gobot.glb" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portraits/gobot.png" id="3"]
+[ext_resource type="Material" path="res://assets/materials/eye_mat.tres" id="m1"]
+[ext_resource type="Material" path="res://assets/materials/eye_mat.tres" id="m2"]
+[resource]
+script = ExtResource("1")
+id = "gobot"
+title = "潮汐灵偶"
+latin = "Automata maris"
+element = "water"
+habitat = "潮间石滩"
+note = "居于潮线附近的蓝色灵偶。它会将退潮后残留的水汽凝成细小的冰晶。"
+hp = 90
+attack = 13
+speed = 12
+model = ExtResource("2")
+portrait = ExtResource("3")
+model_scale = 1.04
+lift = 0
+animation_map = {"walk": "Walk", "idle": "Idle", "attack": "Flip"}
+skills = PackedStringArray("strike", "frost")
+surface_materials = {1: ExtResource("m1"), 2: ExtResource("m2")}
+index = 3
+field_location = Vector2(21, 12)
+motion_bone = "Body"
+approach_offset = Vector2(3.8,2.5)

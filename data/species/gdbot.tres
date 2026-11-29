@@ -1,0 +1,29 @@
+[gd_resource type="Resource" load_steps=7 format=3]
+[ext_resource type="Script" path="res://data/species.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/pets/gdbot.glb" id="2"]
+[ext_resource type="Texture2D" path="res://assets/portraits/gdbot.png" id="3"]
+[ext_resource type="Material" path="res://assets/materials/gdbot_face_mat.tres" id="m1"]
+[ext_resource type="Material" path="res://assets/materials/heart_core_mat.tres" id="m2"]
+[ext_resource type="Material" path="res://assets/materials/glass_mat.tres" id="m3"]
+[resource]
+script = ExtResource("1")
+id = "gdbot"
+title = "烬心守卫"
+latin = "Custos ignis"
+element = "fire"
+habitat = "余烬矿谷"
+note = "透明胸甲下的炉心始终温热。遇到危险时，橙红的脉冲会沿着双臂传导。"
+hp = 86
+attack = 17
+speed = 11
+model = ExtResource("2")
+portrait = ExtResource("3")
+model_scale = 1.1
+lift = 0
+animation_map = {"walk": "walk", "idle": "Idle", "attack": "simple_punch"}
+skills = PackedStringArray("strike", "ember")
+surface_materials = {1: ExtResource("m1"), 2: ExtResource("m2"), 3: ExtResource("m3")}
+index = 4
+field_location = Vector2(24, -19)
+motion_bone = "torso"
+approach_offset = Vector2(-4.0,1.7)
